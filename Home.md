@@ -2,4 +2,4 @@ Welcome to the Aldraheimr wiki!
 
 this is just a test page
 
-link test: [abc](www.wikipedia.com)
+link test: [abc](https://www.wikipedia.com)
